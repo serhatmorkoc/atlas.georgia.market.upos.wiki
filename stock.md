@@ -7,7 +7,7 @@
 Search by Product Name: Ürüne Adına göre filtreleme yapar.
 Search by Barcode: Ürüne Barcod'una göre filtreleme yapar.
 
-Labels
+### Labels
 * Name: Ürünün adı bilgisidir.
 * Barcode: Ürüne ait Barcode kodu.
 * Price: Ürünün KDV dahil satış fiyat bilgisidir.
