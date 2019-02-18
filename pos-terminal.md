@@ -24,5 +24,3 @@ Post Terminal bölümü satış işlemlerin yapıldığı bölümdür. uPos uygu
 * Price: Ürünün tek bir adet fiyatını temsil eder.
 * Tax Rate: Ürünün hangi KDV oranını temsil eder.
 * Total Price: (Price x Quantity) = Total Price
-
- > macro test
