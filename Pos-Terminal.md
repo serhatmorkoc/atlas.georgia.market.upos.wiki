@@ -5,13 +5,13 @@ Post Terminal bölümü satış işlemlerin yapıldığı bölümdür. uPos uygu
 
 
 ### Buton'lar
-* Debit Credit: Satışın Banka Kartı ile yapıldığını ifade eder.
-* Credit Card: Satışın Kredi Kartı ile yapıldığını ifade eder.
-* Cash Payment: Satışın Nakit Ödeme ile yapıldığını ifade eder.
-* Void Order: Satışın Iptal edildiğini ifade eder.
-* New Sale: Yeni bir satış için uygulamayı hazır hale getirir.
-* Search by Product: Bir Ürününü Adı ile aramayı sağlar.
-* Barcode: Bir Ürünü Barcode Numarası ile aramayı sağlar.
+* Debit Credit: Yapılacak olan satışın Banka Kartı ile yapıldığını ifade eder.
+* Credit Card: Yapılacak olan satışın Kredi Kartı ile yapıldığını ifade eder.
+* Cash Payment: Yapılacak olan satışın Nakit Ödeme ile yapıldığını ifade eder.
+* Void Order: Yapılacak olan satışın Iptal edildiğini ifade eder.
+* New Sale: Yapılacak olan yeni bir satış için uygulamayı hazır hale getirir.
+* Search by Product: Bir Ürünün Adı ile arama yapmayı sağlar.
+* Barcode: Bir Ürünün Barcode Numarası ile arama yapmayı sağlar.
 
 
 ***
