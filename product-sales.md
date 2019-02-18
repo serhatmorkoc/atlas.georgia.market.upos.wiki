@@ -2,7 +2,7 @@
 ![product_sales](https://user-images.githubusercontent.com/432303/52934952-0df12180-3369-11e9-9b61-5166fe83d652.jpg)
 
 Product Sales bölümü yapılmış olan satışlara ait bilgileri sunar. Yapmış olduğunuz satış-ların detay bilgisinde(Document Items) kaç adet ürün satıldığı ve bu satış-ların Cash, Credit vs. olduğu gibi detayların bilgileri kullanıcıya sunulur.
-> Örneğin Post Terminal bölümün de 8 ürün farklı adetlerde ürün satışı yaptığımda bu **tek işlem** Documents alanında bu işleme ait 8 ürün için kaç adet satıldığı ve bunlara ait fiyatların bilgisini sunar.
+> Örneğin Post Terminal bölümün de 2 ürün farklı adetlerde ürün satışı yaptığımda bu **tek işlem** Documents alanında bu işleme ait Document Items alanında ise 2 ürün için kaç adet satıldığı ve bunlara ait fiyatların bilgisini sunar.
 
 
 ### Butons
