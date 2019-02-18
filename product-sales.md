@@ -1,7 +1,9 @@
 
 ![product_sales](https://user-images.githubusercontent.com/432303/52934952-0df12180-3369-11e9-9b61-5166fe83d652.jpg)
 
-Documents bölümü, yapılmış olan satışlara ait bilgileri sunar. Yapılmış olan satışın altında kaç adet ürün olduğu ve bu satışın Cash, Credit vs. olduğu gibi detayları bilgiler bulunur.
+Product Sales bölümü yapılmış olan satışlara ait bilgileri sunar. Yapmış olduğunuz satış-ların detay bilgisinde(Document Items) kaç adet ürün satıldığı ve bu satış-ların Cash, Credit vs. olduğu gibi detayların bilgileri kullanıcıya sunulur.
+> Örneğin Post Terminal bölümün de 8 ürün farklı adetlerde ürün satışı yaptığımda bu **tek işlem** Documents alanında bu işleme ait 8 ürün için kaç adet satıldığı ve bunlara ait fiyatların bilgisini sunar.
+
 
 ### Butons
 * Show Document: Seçtiğiniz Start Date ile End Date tarihleri arasında yapılmış satışları gösterir.
