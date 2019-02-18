@@ -10,7 +10,7 @@ Product bölümü uPos uygulamasına kayıtlı olan bütün Ürünlerin listelen
 * Edit Product: Products kısmından seçilen bir ürünü düzenleme işlemi yapar.
 * Delete Product: Products kısmından seçilen bir ürünü sistemden silme işlemini yapar.
 
-### Macros
+### Inputs
 * Search by Product Name: Ürüne adına göre filtreleme yapar.
 * Search by Barcode: Ürüne barcoduna göre filtreleme yapar.
 
