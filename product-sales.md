@@ -13,3 +13,17 @@ Documents bölümü, yapılmış olan satışlara ait bilgileri sunar. Yapılmı
 * Last Week: Geçen haftaya ait yapılmış satışları gösterir.
 * Lash Month: Geçen aya ait yapılmış satışları gösterir.
 * Last Year: Geçen yıla ait yapılmış satışları gösterir.
+
+### Labels
+* Document Count: Filtre yaptığınız toplam satışların işlem sayısını gösterir.
+* Total Price: Filtre yaptığınız toplam satışların toplam fiyatını gösterir.
+
+### Labels
+* UserId: Yapılan işlemin hangi kullanıcı ID sine ait olduğu bilgisidir.
+* UserFullName: Yapılan işlemin hangi kayıtlı kullanıcı tarafından yapıldığı bilgisidir.
+* Payment Taype: Yapılan işlemin hangi tipte yapıldığı bilgisidir (Debit Credit, Credit Card, Cash Payment)
+* Order Number: Yapılan işleme ait satış numarısıdır, bu numara benzersiz ve her satış için farklı üretilir.
+* Created Date: Yapılan işlemin hangi tarihte yapıldığını bilgisidir.
+* Total Price: Yapılan işlemin Toplam Fıyat bilgisidir.
+
+
