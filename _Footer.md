@@ -1,3 +1,3 @@
-Buton nedir:
-Macro nedir:
-Label nedir:
+> Buton nedir? Macro nedir? Label nedir?
+
+
