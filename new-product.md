@@ -14,9 +14,9 @@
 * Product Name: Ürüne ait İsim girilmesini sağlar.
 * Product Group: Ürüne ait Product Group seçiminin yapılmasını sağlar.
 * Tax Rate: Ürüne ait Tax Rate seçiminin yapılmasını sağlar.
-* Cost Price:
-* Sale Price:
-* Stock Quantity:
-* Description:
-* Margin:
+* Cost Price: Ürünün KDV **hariç** fiyatının girilmesini sağlar.
+* Sale Price: Ürünün Satış fiyatının girilmesini sağlar, KDV miktarı seçtiğiniz Tax Rate ile otomatik hesaplanır.
+* Stock Quantity: Ürüne ait stock miktarın girilmesini sağlar.
+* Description: Ürüne ait Açıklama bilgisinin girilmesini sağlar (_opsiyonel_)
+* Margin: Ürüne ait Genişlik bilgisinin girilmesini sağlar (_opsiyonel_)
 
