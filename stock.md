@@ -4,8 +4,8 @@
 * Clear Search: Filtreleri(Searching) temizlemesi yapar.
 
 ### Inputs
-Search by Product Name: Ürüne Adına göre filtreleme yapar.
-Search by Barcode: Ürüne Barcod'una göre filtreleme yapar.
+* Search by Product Name: Ürüne Adına göre filtreleme yapar.
+* Search by Barcode: Ürüne Barcod'una göre filtreleme yapar.
 
 ### Labels
 * Name: Ürünün adı bilgisidir.
