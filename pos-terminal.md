@@ -4,19 +4,18 @@
 Post Terminal bölümü satış işlemlerin yapıldığı bölümdür. uPos uygulamasına kayıtlı ürünlerin Barcode cihazı ile yahut manuel olarak elle Barcode Numarası girilerek sepete ekleme foksiyonların yapıldığı ana bölümdür.
 
 
-### Buton'lar
+### Butons
 * Debit Credit: Yapılacak olan satışın Banka Kartı ile yapıldığını ifade eder.
 * Credit Card: Yapılacak olan satışın Kredi Kartı ile yapıldığını ifade eder.
 * Cash Payment: Yapılacak olan satışın Nakit Ödeme ile yapıldığını ifade eder.
 * Void Order: Yapılacak olan satışın Iptal edildiğini ifade eder.
 * New Sale: Yapılacak olan yeni bir satış için uygulamayı hazır hale getirir.
+
+### Macros
 * Search by Product: Bir Ürünün Adı ile arama yapmayı sağlar.
 * Barcode: Bir Ürünün Barcode Numarası ile arama yapmayı sağlar.
 
-
-***
-
-### Macro'lar
+### Labels
 * Subtotal: Ürünün KDV'siz fiyatını temsil eder.
 * Tax: Ürünün KDV fiyatını temsil eder.
 * Total: Sepete eklenen toplam Ürünlerin Toplam Fiyatını temsil eder.
