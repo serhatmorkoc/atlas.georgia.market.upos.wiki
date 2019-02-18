@@ -18,12 +18,19 @@ Documents bölümü, yapılmış olan satışlara ait bilgileri sunar. Yapılmı
 * Document Count: Filtre yaptığınız toplam satışların işlem sayısını gösterir.
 * Total Price: Filtre yaptığınız toplam satışların toplam fiyatını gösterir.
 
-### Labels
-* UserId: Yapılan işlemin hangi kullanıcı ID sine ait olduğu bilgisidir.
+### Document Labels
 * UserFullName: Yapılan işlemin hangi kayıtlı kullanıcı tarafından yapıldığı bilgisidir.
 * Payment Taype: Yapılan işlemin hangi tipte yapıldığı bilgisidir (Debit Credit, Credit Card, Cash Payment)
 * Order Number: Yapılan işleme ait satış numarısıdır, bu numara benzersiz ve her satış için farklı üretilir.
 * Created Date: Yapılan işlemin hangi tarihte yapıldığını bilgisidir.
 * Total Price: Yapılan işlemin Toplam Fıyat bilgisidir.
 
-
+### Document Item Labels
+* SKU: Her bir ürüne atanan benzersiz numara bilgisidir.
+* Product Name: Ürünün adı bilgisidir.
+* Tax Rate: Ürünün KDV **oran** bilgisidir.
+* Quantity: Bu üründen kaç adet satıldığı bilgisidir.
+* Cost: Ürünün maliyat fiyat bilgisidir.
+* Price: Ürünün KDV **dahil** satış fiyat bilgisidir.
+* Price Before Tax: Ürünün KDV **hariç** toplam fiyat bilgisidir. 
+* Total: Ürünün toplam fiyat bilgisidir.
