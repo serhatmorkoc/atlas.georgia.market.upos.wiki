@@ -3,4 +3,4 @@
 3. [Products](https://github.com/serhatmorkoc/atlas.georgia.market.upos/wiki/product)
 	1. [Product Groups](https://github.com/serhatmorkoc/atlas.georgia.market.upos/wiki/product-groups)
 	1. [New Product](https://github.com/serhatmorkoc/atlas.georgia.market.upos/wiki/new-product)
-4. Stock
+4. [Stock](https://github.com/serhatmorkoc/atlas.georgia.market.upos/wiki/stock)
