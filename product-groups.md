@@ -6,5 +6,5 @@
 
 ### Labels
 * Name: Group ismi bilgisidir.
-* Enable: Yeni bir ürün ekleme işlemi yapılırken Product Group listesinde gösterilip gösterilmeyeceği bilgidir.
+* Enable: Yeni bir ürün ekleme işlemi yapılırken Product Group listesinde gösterilip gösterilmeyeceği bilgisidir.
 * Created Date: Product Group'un ne zaman oluşturulduğu tarih bilgisidir.
