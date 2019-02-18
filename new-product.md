@@ -1,5 +1,7 @@
 ![new_add_product](https://user-images.githubusercontent.com/432303/52940547-e48bc200-3377-11e9-8bd1-c78a69057586.jpg)
 
+New Product bölümü uPos uygulamasına Yeni Ürün ekleme işlemlerin yapıldığı bölümdür. Yeni bir ürün girilirken Tax Rate ve Sale Price alanlarına dikkat edilmesi önerilir. Sale Price alanı seçtiğiniz Tax Rate oranına göre Tax hesaplaması yapıp üzerine ekleme işlemi yapar.
+
 ### Butons
 * Clear Form: Formun temizleme işlemini yapar.
 * Save: Girdiğiniz ürüne ait bilgilerin kayıt edilmesini yapar.
