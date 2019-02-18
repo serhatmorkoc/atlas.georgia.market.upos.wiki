@@ -3,8 +3,16 @@
 Product bölümü uPos uygulamasına kayıtlı olan bütün Ürünlerin listelendiği ve bu ürünlere ait çeşitli filtreler yapıldığı bölümdür. Bu bölümde yeni bir ürün ekliyebilir ve bu ürünü düzenleyebilirsiniz ayrıca yeni Product Group ekliyebilir ve düzenlemesini gerçekleştirebileceğiniz bölümdür. 
 
 ### Butons
+* Clear Search: Filtreleri(Searching) temizlemesi yapar.
+* Refresh: Products alanına ait bölümün tekrar yenilenmesini yapar.
+* Product Groups: Yeni bir Ürün Groubu ekleme bölümünü açar.
+* New Product: Yeni bir Ürün ekleme bölümünü açar.
+* Edit Product: Products kısmından seçilen bir ürünü düzenleme işlemi yapar.
+* Delete Product: Products kısmından seçilen bir ürünü sistemden silme işlemini yapar.
 
 ### Macros
+* Search by Product Name: Ürüne adına göre filtreleme yapar.
+* Search by Barcode: Ürüne barcoduna göre filtreleme yapar.
 
 ### Labels
 * Name: Ürünün adı bilgisidir.
