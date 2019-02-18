@@ -17,12 +17,12 @@ Product bölümü uPos uygulamasına kayıtlı olan bütün Ürünlerin listelen
 ### Labels
 * Name: Ürünün adı bilgisidir.
 * SKU: Her bir Ürün için oluşturulan bir koddur.
-* Barcode: Değişen genişlikte çubuklar biçiminde, elektronik tarayıcıyla okunabilen simgedir.
+* Barcode: Ürüne ait Barcode kodu.
 * Quantity: Bu üründen kaç adet olduğunu bilgisidir.
-* Cost: Ürünün maliyat fiyat bilgisidir.
+* Cost: Ürünün maliyet fiyat bilgisidir.
 * Price: Ürünün KDV dahil satış fiyat bilgisidir.
 * Product Group: Ürünün hangi gruba dahil olduğu bilgisidir.
 * Tax Rate: Ürünün KDV oran bilgisidir.
 * Enable: Ürünün Pos Terminal bölümün satış için gösterilip gösterilmeyeceği bilgidir.
 * Created Date: Ürünün ne zaman oluşturulduğu tarih bilgisidir.
-* Updated Date: Ürünün ne zaman güncelendiği bilgisidir.
+* Updated Date: Ürünün ne zaman güncellendiği bilgisidir.
